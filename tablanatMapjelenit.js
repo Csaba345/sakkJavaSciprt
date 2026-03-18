@@ -1,0 +1,1 @@
+import { ppozicio, utesEllenorzes } from "./fug.js";
